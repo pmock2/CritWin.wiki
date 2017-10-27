@@ -1,0 +1,1 @@
+Thanks to all the contributors to the site! Lets work hard to meet our **August 2018** release goal!
