@@ -6,6 +6,7 @@ In order to be a normal old PHP dev for the site, you'll need a couple of things
 
 **2.** Download PHP 7 (included on mac)
 
-**3.** [A branch for your devlopment](**3.** [A cloned copy of the entire site](https://github.com/pmock2/CritWin/wiki/Website-Breakdown))
+**3.** A Branch for your development
 
+**4.** [A cloned copy of the entire site](https://github.com/pmock2/CritWin/wiki/Website-Breakdown)
 
