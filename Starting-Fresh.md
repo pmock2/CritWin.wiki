@@ -1,4 +1,4 @@
-**Before you dive into development, we highly recommend that you familiarize yourself with both the [site](critwin.com) and DND in general.**
+**Before you dive into development, we highly recommend that you familiarize yourself with both the [site](http://critwin.com/) and DND in general.**
 
 In order to be a normal old PHP dev for the site, you'll need a couple of things:
 
